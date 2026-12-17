@@ -107,6 +107,7 @@ None of these is part of the proof; they are evidence that the program does what
 | `tests/test_lagrange.py`: Lagrange's rotating-triangle solution, known in closed form, for the same masses | the exact solution lies inside the enclosures |
 | `tests/independent_decimal.py`: an independent 80-digit integration (other coordinates, other arithmetic, no shared code), compared by `tests/check_independent.py` | inside all 67 enclosures; at $t = 64$ it agrees with the centre of the box to about $10^{-26}$ |
 | `tests/second_run.py`: a second validated run with other parameters (320-bit numbers, order 22, another merging rule) | its enclosures intersect those of the main run at all 67 times; same verdict |
+| `independent_check/orbit_check.py`: a plain 64-bit floating-point run (scipy DOP853), written by Claude and reviewed by Abdulaziz Alsahali | shows the ejection; 7 of 9 checks inside the proved bounds, the 2 misses come from float error amplified by chaos (see the script output) |
 | conservation of energy | the enclosure of the energy at $T = 64$ contains $-769/60$, with radius $7\cdot10^{-18}$ |
 
 To run them:
