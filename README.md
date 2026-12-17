@@ -34,7 +34,7 @@ bounds in the shaded region $t \ge 64$ are the proved ones.*
 This is a computer-assisted proof. Its correctness rests on the mathematics in [PROOF.md](PROOF.md) and on
 about 900 lines of Python in which every bound is computed with exact integer arithmetic. It has **not been
 peer reviewed or formally verified**, and the programs and the write-up were produced with substantial help
-from an AI assistant (Anthropic's Claude). The cross-checks listed below all pass, but please treat the
+from an AI assistant (Anthropic's Claude). The rigorous cross-checks listed below all pass (the floating-point check is illustrative only), but please treat the
 result as a claim to be checked, and open an issue if you find a gap. No earlier rigorous proof seems to be
 on record (the references below are numerical); the literature search behind that statement was not
 exhaustive.
