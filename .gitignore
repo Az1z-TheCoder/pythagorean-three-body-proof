@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+independent.txt
+taylor_quad
+dense.txt
+steps70.txt
